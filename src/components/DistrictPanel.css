@@ -1,0 +1,187 @@
+.district-panel {
+  background: linear-gradient(160deg, #0f0f1f 0%, #0a0a15 100%);
+  border: 1px solid #1e1e35;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border-top-color: var(--dc, #4fc3f7);
+  box-shadow: 0 -2px 0 0 var(--dc, #4fc3f7);
+  transition: all 0.3s ease;
+}
+
+.district-panel__header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.district-panel__duration {
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--dc);
+  line-height: 1;
+  font-family: 'Courier New', monospace;
+}
+
+.district-panel__name {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--dc);
+  opacity: 0.65;
+}
+
+.district-panel__desc {
+  font-size: 12px;
+  color: #55557a;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.district-panel__stats {
+  display: flex;
+  gap: 20px;
+}
+
+.district-panel__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.district-panel__stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #c0c0e0;
+  font-family: 'Courier New', monospace;
+}
+
+.district-panel__stat-label {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: #44446a;
+  text-transform: uppercase;
+}
+
+/* Progress bar */
+.progress-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.progress-bar__track {
+  height: 4px;
+  background: #15153a;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  background: var(--dc);
+  border-radius: 2px;
+  transition: width 0.6s ease;
+  box-shadow: 0 0 6px var(--dg);
+}
+
+.progress-bar__label {
+  font-size: 10px;
+  color: #44446a;
+  letter-spacing: 0.1em;
+}
+
+/* Examples */
+.district-panel__examples {
+  background: #0a0a18;
+  border-radius: 8px;
+  padding: 10px 12px;
+  border: 1px solid #15153a;
+}
+
+.district-panel__examples-title {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #33334d;
+  margin-bottom: 8px;
+}
+
+.district-panel__examples-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.district-panel__example {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.district-panel__example-cycles {
+  color: var(--dc);
+  opacity: 0.8;
+  min-width: 56px;
+  font-family: 'Courier New', monospace;
+}
+
+.district-panel__example-eq {
+  color: #33334d;
+}
+
+.district-panel__example-days {
+  color: #55557a;
+}
+
+/* Start button */
+.district-panel__start-btn {
+  width: 100%;
+  padding: 11px 0;
+  background: transparent;
+  border: 1px solid var(--dc);
+  border-radius: 8px;
+  color: var(--dc);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.district-panel__start-btn:hover:not(:disabled) {
+  background: var(--dc);
+  color: #080810;
+  box-shadow: 0 0 16px var(--dg);
+}
+
+.district-panel__start-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.district-panel__active-note {
+  text-align: center;
+  font-size: 11px;
+  color: var(--dc);
+  letter-spacing: 0.12em;
+  padding: 8px 0;
+  animation: fadePulse 2s ease-in-out infinite;
+}
+
+@keyframes fadePulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.district-panel__blocked {
+  font-size: 10px;
+  color: #33334d;
+  text-align: center;
+  margin: 0;
+  letter-spacing: 0.08em;
+}

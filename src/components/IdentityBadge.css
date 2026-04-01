@@ -1,0 +1,71 @@
+.identity-badge {
+  background: linear-gradient(160deg, #0f0f1f 0%, #0a0a15 100%);
+  border: 1px solid var(--badge-color, #444460);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 0 20px var(--badge-glow, rgba(68, 68, 96, 0.2));
+  transition: all 0.3s ease;
+}
+
+.identity-badge--empty {
+  border-color: #252540;
+  box-shadow: none;
+}
+
+.identity-badge__prefix {
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  color: #44446a;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.identity-badge--empty .identity-badge__prefix {
+  display: none;
+}
+
+.identity-badge__title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--badge-color, #555580);
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+}
+
+.identity-badge--empty .identity-badge__title {
+  font-size: 13px;
+  color: #33334d;
+}
+
+.identity-badge__sub {
+  font-size: 11px;
+  color: #2a2a40;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+
+.identity-badge__cycles {
+  font-size: 11px;
+  color: var(--badge-color);
+  opacity: 0.6;
+  margin-top: 6px;
+  letter-spacing: 0.1em;
+}
+
+.identity-badge__others {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.identity-badge__other-tag {
+  font-size: 10px;
+  padding: 3px 8px;
+  border-radius: 20px;
+  border: 1px solid #2a2a45;
+  color: #44446a;
+  letter-spacing: 0.08em;
+}
